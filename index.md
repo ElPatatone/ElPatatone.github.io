@@ -9,3 +9,4 @@ I enjoy exploring complex systems by looking at the underlying mechanics, identi
 
 Here, I write about what I'm learning, build things that interest me, and explore ideas across both the digital and physical world.
 
+You can see what I am doing now [here](/now/).
